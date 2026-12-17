@@ -23,6 +23,8 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
+    env:
+      DATA_SOURCE: okx
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4

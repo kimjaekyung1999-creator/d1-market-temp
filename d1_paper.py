@@ -9,7 +9,9 @@ Commands
 Both live modes are idempotent: running them twice in the same hour changes nothing.
 Lines starting with "ALERT:" mark major events. Exit code 2 = data fetch failed (state untouched).
 
-Data: Bybit v5 public endpoints on api.bybit.com (category=linear): daily and 1h klines, funding history.
+Data: DATA_SOURCE=bybit (default): Bybit v5 public endpoints, daily and 1h klines and funding.
+      DATA_SOURCE=okx: OKX USDT swaps (UTC daily bars), OKX funding for about the last 3 months and
+      Binance's public monthly funding archive before that. GitHub's US runners can't reach Bybit.
 Files (next to this script): state.json, daily_log.csv, hourly_log.csv
 
 Rules (REPORT_N4, with REPORT_N6's 1.5x per-coin cap)
@@ -32,7 +34,7 @@ Interpretations (not spelled out in the report, chosen here):
    then the best price and trail are updated with that bar's extreme (conservative). Gaps fill at the open.
  - ATR14 is Wilder's; EMAs use adjust=False. Sizing uses equity marked at the signal close.
 """
-import argparse, csv, json, os, sys, time, urllib.parse, urllib.request
+import argparse, csv, io, json, os, sys, time, urllib.parse, urllib.request, zipfile
 
 import numpy as np
 import pandas as pd
@@ -43,6 +45,10 @@ LOG = os.path.join(HERE, "daily_log.csv")
 HLOG = os.path.join(HERE, "hourly_log.csv")
 DASH = os.path.join(HERE, "dashboard.json")
 BASE = "https://api.bybit.com"
+OKX = "https://www.okx.com"
+BINANCE_ARCHIVE = "https://data.binance.vision/data/futures/um/monthly/fundingRate"
+# bybit: Bybit v5 (blocked from US servers such as GitHub Actions); okx: OKX USDT swaps, UTC-aligned bars
+SOURCE = os.environ.get("DATA_SOURCE", "bybit").lower()
 
 UNIVERSE = ["BTC", "ETH", "BNB", "XRP", "SOL", "DOGE", "ADA", "LINK", "AVAX", "LTC", "DOT", "BCH"]
 TRADE = ["BTC", "ETH", "BNB", "XRP", "SOL"]
@@ -84,7 +90,7 @@ def _get(path, params, retries=4):
     raise DataError(f"{BASE}{path} {params.get('symbol', '')}: {last}")
 
 
-def klines(sym, start, interval="D"):
+def klines_bybit(sym, start, interval="D"):
     start_ms = int(pd.Timestamp(start).timestamp() * 1000)
     end_ms = int(NOW.timestamp() * 1000)
     rows = []
@@ -105,7 +111,7 @@ def klines(sym, start, interval="D"):
     return df[["open", "high", "low", "close"]]
 
 
-def funding(sym, start):
+def funding_bybit(sym, start):
     start_ms = int(pd.Timestamp(start).timestamp() * 1000)
     end_ms = int(NOW.timestamp() * 1000)
     rows = []
@@ -128,6 +134,94 @@ def funding(sym, start):
     s = s[~s.index.duplicated()]
     # a stamp at 00:00 settles the day that just ended
     return s.groupby((s.index - pd.Timedelta(milliseconds=1)).floor("D")).sum()
+
+
+def _get_okx(path, params, retries=4):
+    url = OKX + path + "?" + urllib.parse.urlencode(params)
+    last = None
+    for i in range(retries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "d1-paper/1.0"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                d = json.loads(r.read())
+            if d.get("code") == "0":
+                return d["data"]
+            last = f"OKX error {d.get('code')}: {d.get('msg')}"
+        except Exception as e:
+            last = repr(e)
+        time.sleep(1.5 * (i + 1))
+    raise DataError(f"{OKX}{path} {params.get('instId', '')}: {last}")
+
+
+def klines_okx(sym, start, interval="D"):
+    bar = {"D": "1Dutc", "60": "1H"}[interval]
+    inst = sym + "-USDT-SWAP"
+    start_ms = int(pd.Timestamp(start).timestamp() * 1000)
+    rows = _get_okx("/api/v5/market/candles", dict(instId=inst, bar=bar, limit=300))
+    while rows and int(rows[-1][0]) > start_ms:
+        more = _get_okx("/api/v5/market/history-candles", dict(instId=inst, bar=bar, after=rows[-1][0], limit=100))
+        if not more:
+            break
+        rows += more
+        time.sleep(0.12)
+    df = pd.DataFrame([r[:5] for r in rows], columns=["ts", "open", "high", "low", "close"]).astype(float)
+    df = df.drop_duplicates("ts").sort_values("ts")
+    df = df[df["ts"] >= start_ms]
+    df.index = pd.to_datetime(df["ts"].astype("int64"), unit="ms", utc=True)
+    return df[["open", "high", "low", "close"]]
+
+
+def _binance_funding(sym, start, end):
+    """Monthly funding archive from data.binance.vision, used where OKX history (about 3 months) ends."""
+    out = []
+    for mth in pd.period_range(pd.Timestamp(start).tz_localize(None), pd.Timestamp(end).tz_localize(None), freq="M"):
+        url = f"{BINANCE_ARCHIVE}/{sym}USDT/{sym}USDT-fundingRate-{mth}.zip"
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                z = zipfile.ZipFile(io.BytesIO(r.read()))
+            df = pd.read_csv(z.open(z.namelist()[0]))
+        except Exception:
+            continue  # month not published yet
+        t = pd.to_datetime(df["calc_time"].astype("int64"), unit="ms", utc=True)
+        out.append(pd.Series(df["last_funding_rate"].astype(float).values, index=t))
+    return pd.concat(out) if out else pd.Series(dtype=float)
+
+
+def funding_okx(sym, start):
+    inst = sym + "-USDT-SWAP"
+    start_ms = int(pd.Timestamp(start).timestamp() * 1000)
+    rows, after = [], None
+    while True:
+        p = dict(instId=inst, limit=100)
+        if after:
+            p["after"] = after
+        lst = _get_okx("/api/v5/public/funding-rate-history", p)
+        if not lst:
+            break
+        rows += lst
+        after = lst[-1]["fundingTime"]
+        if int(after) <= start_ms or len(lst) < 100:
+            break
+        time.sleep(0.12)
+    s = pd.Series({pd.Timestamp(int(r["fundingTime"]), unit="ms", tz="UTC"): float(r.get("realizedRate") or r["fundingRate"])
+                   for r in rows}, dtype=float).sort_index()
+    first = s.index[0] if len(s) else NOW
+    if pd.Timestamp(start) < first - pd.Timedelta(days=1):
+        old = _binance_funding(sym, start, first)
+        s = pd.concat([old[old.index < first], s]).sort_index()
+    s = s[~s.index.duplicated()]
+    s = s[s.index >= pd.Timestamp(start)]
+    if s.empty:
+        return s
+    return s.groupby((s.index - pd.Timedelta(milliseconds=1)).floor("D")).sum()
+
+
+def klines(sym, start, interval="D"):
+    return klines_okx(sym, start, interval) if SOURCE == "okx" else klines_bybit(sym, start, interval)
+
+
+def funding(sym, start):
+    return funding_okx(sym, start) if SOURCE == "okx" else funding_bybit(sym, start)
 
 
 def load_market(start, fund_start=None, hourly_start=None):
@@ -476,7 +570,7 @@ def write_dashboard(st, ind, eq, px):
                               notional=p["notional"], leverage=p["lev"],
                               upnl=round(float(p["qty"] * (px[s] - p["entry"])), 2),
                               upnl_pct=round(float(side * (px[s] / p["entry"] - 1) * 100), 2)))
-    d = dict(strategy="D1-시장체온 (d1-market-temp)", mode="paper", updated_utc=NOW.strftime("%Y-%m-%d %H:%M"),
+    d = dict(strategy="D1-시장체온 (d1-market-temp)", mode="paper", data_source=SOURCE, updated_utc=NOW.strftime("%Y-%m-%d %H:%M"),
              start_equity=st["start_equity"], equity=round(eq, 2),
              total_return_pct=round((eq / st["start_equity"] - 1) * 100, 2),
              day_pnl_pct=round((eq / st["equity"] - 1) * 100, 2), peak=round(st["peak"], 2),

@@ -2,13 +2,13 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-17 13:10",
+ "updated_utc": "2026-12-17 14:00",
  "start_equity": 10000.0,
- "equity": 9207.8,
- "total_return_pct": -7.92,
- "day_pnl_pct": -7.92,
+ "equity": 9211.71,
+ "total_return_pct": -7.88,
+ "day_pnl_pct": -7.88,
  "peak": 10000.0,
- "drawdown_pct": -7.92,
+ "drawdown_pct": -7.88,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
@@ -19,65 +19,65 @@
    "side": "short",
    "entry": 44009.7931,
    "entry_date": "2026-12-17",
-   "price": 45597.1,
+   "price": 45509.8,
    "stop": 48838.335562,
-   "stop_distance_pct": 7.11,
+   "stop_distance_pct": 7.31,
    "notional": 3646.9,
    "leverage": 0.365,
-   "upnl": -131.53,
-   "upnl_pct": -3.61
+   "upnl": -124.3,
+   "upnl_pct": -3.41
   },
   {
    "sym": "ETH",
    "side": "short",
    "entry": 1359.422051,
    "entry_date": "2026-12-17",
-   "price": 1441.23,
+   "price": 1447.11,
    "stop": 1511.477176,
-   "stop_distance_pct": 4.87,
+   "stop_distance_pct": 4.45,
    "notional": 3577.18,
    "leverage": 0.358,
-   "upnl": -215.27,
-   "upnl_pct": -6.02
+   "upnl": -230.74,
+   "upnl_pct": -6.45
   },
   {
    "sym": "BNB",
    "side": "short",
    "entry": 430.130922,
    "entry_date": "2026-12-17",
-   "price": 436.43,
+   "price": 437.67,
    "stop": 470.254114,
-   "stop_distance_pct": 7.75,
+   "stop_distance_pct": 7.44,
    "notional": 4289.29,
    "leverage": 0.429,
-   "upnl": -62.81,
-   "upnl_pct": -1.46
+   "upnl": -75.18,
+   "upnl_pct": -1.75
   },
   {
    "sym": "XRP",
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7667,
+   "price": 0.7624,
    "stop": 0.806995,
-   "stop_distance_pct": 5.26,
+   "stop_distance_pct": 5.85,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -182.26,
-   "upnl_pct": -4.6
+   "upnl": -159.02,
+   "upnl_pct": -4.01
   },
   {
    "sym": "SOL",
    "side": "short",
    "entry": 54.163746,
    "entry_date": "2026-12-17",
-   "price": 56.99,
+   "price": 56.97,
    "stop": 60.463287,
-   "stop_distance_pct": 6.09,
+   "stop_distance_pct": 6.13,
    "notional": 3440.25,
    "leverage": 0.344,
-   "upnl": -179.51,
-   "upnl_pct": -5.22
+   "upnl": -178.24,
+   "upnl_pct": -5.18
   }
  ],
  "pending": null,
@@ -92,6 +92,10 @@
   {
    "time": "2026-12-17 13:10",
    "equity": 9207.8
+  },
+  {
+   "time": "2026-12-17 14:00",
+   "equity": 9211.71
   }
  ],
  "daily_log": [

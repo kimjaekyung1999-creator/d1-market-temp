@@ -1,0 +1,169 @@
+{
+ "version": 2,
+ "start_equity": 10000.0,
+ "cash": 28894.722477763476,
+ "equity": 10000.0,
+ "peak": 10000.0,
+ "dd_alerted": [],
+ "day_drop_alerted": null,
+ "book_dir": -1,
+ "signal_dir": -1,
+ "stopped": [],
+ "positions": {
+  "BTC": {
+   "side": "short",
+   "qty": -0.08286559331857532,
+   "entry": 44009.7931,
+   "entry_date": "2026-12-17",
+   "stop_dist": 4828.542462401117,
+   "stop": 48838.33556240112,
+   "best": 43843.9,
+   "notional": 3646.9,
+   "lev": 0.365,
+   "entry_cost": 4.011587378765166,
+   "funding": 0.0
+  },
+  "ETH": {
+   "side": "short",
+   "qty": -2.631394981906996,
+   "entry": 1359.422051,
+   "entry_date": "2026-12-17",
+   "stop_dist": 152.05512526057302,
+   "stop": 1511.477176260573,
+   "best": 1355.03,
+   "notional": 3577.18,
+   "lev": 0.358,
+   "entry_cost": 3.9348939996246286,
+   "funding": 0.0
+  },
+  "BNB": {
+   "side": "short",
+   "qty": -9.97205642754401,
+   "entry": 430.130922,
+   "entry_date": "2026-12-17",
+   "stop_dist": 40.12319218446088,
+   "stop": 470.2541141844609,
+   "best": 428.7,
+   "notional": 4289.29,
+   "lev": 0.429,
+   "entry_cost": 4.718218807957084,
+   "funding": 0.0
+  },
+  "XRP": {
+   "side": "short",
+   "qty": -5405.215262543137,
+   "entry": 0.73298,
+   "entry_date": "2026-12-17",
+   "stop_dist": 0.07401471446251814,
+   "stop": 0.8069947544625181,
+   "best": 0.7284,
+   "notional": 3961.91,
+   "lev": 0.396,
+   "entry_cost": 4.358106389282227,
+   "funding": 0.0
+  },
+  "SOL": {
+   "side": "short",
+   "qty": -63.51574824906712,
+   "entry": 54.163746,
+   "entry_date": "2026-12-17",
+   "stop_dist": 6.2995406185217995,
+   "stop": 60.463286618521806,
+   "best": 53.99,
+   "notional": 3440.25,
+   "lev": 0.344,
+   "entry_cost": 3.784275940678658,
+   "funding": 0.0
+  }
+ },
+ "pending": null,
+ "last_closed": "2026-12-16",
+ "last_open_filled": "2026-12-17",
+ "last_hour": "2026-12-17T12:00:00+00:00",
+ "last_hour_run": "2026-12-17T13:00:00+00:00",
+ "regime": -1,
+ "breadth": 0.0,
+ "trades": [
+  {
+   "time": "2026-12-17",
+   "sym": "BTC",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 44009.7931,
+   "stop": 48838.335562,
+   "notional": 3646.9,
+   "lev": 0.365
+  },
+  {
+   "time": "2026-12-17",
+   "sym": "ETH",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 1359.422051,
+   "stop": 1511.477176,
+   "notional": 3577.18,
+   "lev": 0.358
+  },
+  {
+   "time": "2026-12-17",
+   "sym": "BNB",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 430.130922,
+   "stop": 470.254114,
+   "notional": 4289.29,
+   "lev": 0.429
+  },
+  {
+   "time": "2026-12-17",
+   "sym": "XRP",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 0.73298,
+   "stop": 0.806995,
+   "notional": 3961.91,
+   "lev": 0.396
+  },
+  {
+   "time": "2026-12-17",
+   "sym": "SOL",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 54.163746,
+   "stop": 60.463287,
+   "notional": 3440.25,
+   "lev": 0.344
+  }
+ ],
+ "alerts": [
+  {
+   "time": "2026-12-17 13:10",
+   "text": "new down signal: short BTC, ETH, BNB, XRP, SOL at next open"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "BTC short opened at 44009.8, stop 48838.3, notional 3,647 (0.36x)"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "ETH short opened at 1359.42, stop 1511.48, notional 3,577 (0.36x)"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "BNB short opened at 430.131, stop 470.254, notional 4,289 (0.43x)"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "XRP short opened at 0.73298, stop 0.806995, notional 3,962 (0.40x)"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "SOL short opened at 54.1637, stop 60.4633, notional 3,440 (0.34x)"
+  }
+ ]
+}

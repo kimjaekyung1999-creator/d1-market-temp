@@ -1,0 +1,226 @@
+{
+ "strategy": "D1-시장체온 (d1-market-temp)",
+ "mode": "paper",
+ "data_source": "okx",
+ "updated_utc": "2026-12-17 13:10",
+ "start_equity": 10000.0,
+ "equity": 9207.8,
+ "total_return_pct": -7.92,
+ "day_pnl_pct": -7.92,
+ "peak": 10000.0,
+ "drawdown_pct": -7.92,
+ "regime": "down",
+ "breadth_pct": 0,
+ "book": "down",
+ "last_daily_close": "2026-12-16",
+ "positions": [
+  {
+   "sym": "BTC",
+   "side": "short",
+   "entry": 44009.7931,
+   "entry_date": "2026-12-17",
+   "price": 45597.1,
+   "stop": 48838.335562,
+   "stop_distance_pct": 7.11,
+   "notional": 3646.9,
+   "leverage": 0.365,
+   "upnl": -131.53,
+   "upnl_pct": -3.61
+  },
+  {
+   "sym": "ETH",
+   "side": "short",
+   "entry": 1359.422051,
+   "entry_date": "2026-12-17",
+   "price": 1441.23,
+   "stop": 1511.477176,
+   "stop_distance_pct": 4.87,
+   "notional": 3577.18,
+   "leverage": 0.358,
+   "upnl": -215.27,
+   "upnl_pct": -6.02
+  },
+  {
+   "sym": "BNB",
+   "side": "short",
+   "entry": 430.130922,
+   "entry_date": "2026-12-17",
+   "price": 436.43,
+   "stop": 470.254114,
+   "stop_distance_pct": 7.75,
+   "notional": 4289.29,
+   "leverage": 0.429,
+   "upnl": -62.81,
+   "upnl_pct": -1.46
+  },
+  {
+   "sym": "XRP",
+   "side": "short",
+   "entry": 0.73298,
+   "entry_date": "2026-12-17",
+   "price": 0.7667,
+   "stop": 0.806995,
+   "stop_distance_pct": 5.26,
+   "notional": 3961.91,
+   "leverage": 0.396,
+   "upnl": -182.26,
+   "upnl_pct": -4.6
+  },
+  {
+   "sym": "SOL",
+   "side": "short",
+   "entry": 54.163746,
+   "entry_date": "2026-12-17",
+   "price": 56.99,
+   "stop": 60.463287,
+   "stop_distance_pct": 6.09,
+   "notional": 3440.25,
+   "leverage": 0.344,
+   "upnl": -179.51,
+   "upnl_pct": -5.22
+  }
+ ],
+ "pending": null,
+ "blocked": [],
+ "equity_daily": [
+  {
+   "date": "2026-12-16",
+   "equity": 10000.0
+  }
+ ],
+ "equity_hourly": [
+  {
+   "time": "2026-12-17 13:10",
+   "equity": 9207.8
+  }
+ ],
+ "daily_log": [
+  {
+   "date": "2026-12-16",
+   "regime": "down",
+   "breadth": 0.0,
+   "btc_close": 44023.0,
+   "btc_ema20": 50484.43,
+   "btc_ema50": 59423.56,
+   "equity": 10000.0,
+   "day_pnl_pct": 0.0,
+   "drawdown_pct": 0.0,
+   "open_positions": 0,
+   "gross_lev": 0.0,
+   "next_open_action": "signal"
+  }
+ ],
+ "monthly": [],
+ "trades": [
+  {
+   "time": "2026-12-17",
+   "sym": "BTC",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 44009.7931,
+   "stop": 48838.335562,
+   "notional": 3646.9,
+   "lev": 0.365
+  },
+  {
+   "time": "2026-12-17",
+   "sym": "ETH",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 1359.422051,
+   "stop": 1511.477176,
+   "notional": 3577.18,
+   "lev": 0.358
+  },
+  {
+   "time": "2026-12-17",
+   "sym": "BNB",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 430.130922,
+   "stop": 470.254114,
+   "notional": 4289.29,
+   "lev": 0.429
+  },
+  {
+   "time": "2026-12-17",
+   "sym": "XRP",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 0.73298,
+   "stop": 0.806995,
+   "notional": 3961.91,
+   "lev": 0.396
+  },
+  {
+   "time": "2026-12-17",
+   "sym": "SOL",
+   "side": "short",
+   "action": "entry",
+   "reason": "signal",
+   "entry": 54.163746,
+   "stop": 60.463287,
+   "notional": 3440.25,
+   "lev": 0.344
+  }
+ ],
+ "alerts": [
+  {
+   "time": "2026-12-17 13:10",
+   "text": "new down signal: short BTC, ETH, BNB, XRP, SOL at next open"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "BTC short opened at 44009.8, stop 48838.3, notional 3,647 (0.36x)"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "ETH short opened at 1359.42, stop 1511.48, notional 3,577 (0.36x)"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "BNB short opened at 430.131, stop 470.254, notional 4,289 (0.43x)"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "XRP short opened at 0.73298, stop 0.806995, notional 3,962 (0.40x)"
+  },
+  {
+   "time": "2026-12-17 13:10",
+   "text": "SOL short opened at 54.1637, stop 60.4633, notional 3,440 (0.34x)"
+  }
+ ],
+ "settings": {
+  "risk": 0.04,
+  "stop_atr": 1.5,
+  "cap_coin": 1.5,
+  "cap_total": 5.0,
+  "fee_bp": 11.0,
+  "slip_bp": 2.9999999999999996,
+  "universe": [
+   "BTC",
+   "ETH",
+   "BNB",
+   "XRP",
+   "SOL",
+   "DOGE",
+   "ADA",
+   "LINK",
+   "AVAX",
+   "LTC",
+   "DOT",
+   "BCH"
+  ],
+  "traded": [
+   "BTC",
+   "ETH",
+   "BNB",
+   "XRP",
+   "SOL"
+  ]
+ }
+}

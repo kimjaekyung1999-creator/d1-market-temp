@@ -1,0 +1,67 @@
+name: d1-paper
+
+on:
+  schedule:
+    - cron: "5 0 * * *"      # 00:05 UTC = 09:05 KST daily judgment and report
+    - cron: "5 1-23 * * *"   # hourly status, stops and trails
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily | hourly | backtest | probe"
+        default: "hourly"
+      start:
+        description: "backtest start date"
+        default: "2024-01-01"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: d1-paper
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas numpy
+      - name: Pick mode
+        id: m
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "${{ github.event.schedule }}" = "5 0 * * *" ]; then echo "mode=daily" >> "$GITHUB_OUTPUT"; else echo "mode=hourly" >> "$GITHUB_OUTPUT"; fi
+          else
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Probe data hosts
+        if: steps.m.outputs.mode == 'probe'
+        run: |
+          for u in \
+            "https://api.bybit.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=D&limit=2" \
+            "https://api.bytick.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=D&limit=2" \
+            "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=2" \
+            "https://data.binance.vision/?prefix=data/futures/um/daily/klines/BTCUSDT/1d/" \
+            "https://www.okx.com/api/v5/market/candles?instId=BTC-USDT-SWAP&bar=1D&limit=2"; do
+            code=$(curl -s -o /tmp/b -w '%{http_code}' -m 20 "$u"); echo "$code $u"; head -c 200 /tmp/b; echo
+          done
+          code=$(curl -s -o /tmp/b -w '%{http_code}' -m 20 -X POST https://api.hyperliquid.xyz/info -H 'Content-Type: application/json' -d '{"type":"candleSnapshot","req":{"coin":"BTC","interval":"1d","startTime":1765900800000}}'); echo "$code hyperliquid"; head -c 200 /tmp/b; echo
+      - name: Backtest
+        if: steps.m.outputs.mode == 'backtest'
+        run: python3 d1_paper.py --backtest "${{ inputs.start }}" | tee "backtest_${{ inputs.start }}.txt"
+      - name: Paper run
+        if: steps.m.outputs.mode == 'daily' || steps.m.outputs.mode == 'hourly'
+        run: python3 d1_paper.py --${{ steps.m.outputs.mode }} | tee last_report.txt
+      - name: Save state
+        if: steps.m.outputs.mode != 'probe'
+        run: |
+          git config user.name "d1-paper-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f state.json daily_log.csv hourly_log.csv dashboard.json last_report.txt backtest_*.txt 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "paper: ${{ steps.m.outputs.mode }} $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && break; sleep 5; done

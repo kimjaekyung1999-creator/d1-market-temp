@@ -1,0 +1,7 @@
+state.json
+state.json.tmp
+daily_log.csv
+hourly_log.csv
+dashboard.json
+dashboard.json.tmp
+__pycache__/

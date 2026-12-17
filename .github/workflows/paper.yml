@@ -12,6 +12,9 @@ on:
       start:
         description: "backtest start date"
         default: "2024-01-01"
+      cap_coin:
+        description: "per-coin leverage cap for a backtest (live always uses the script default 1.5)"
+        default: "1.5"
 
 permissions:
   contents: write
@@ -54,7 +57,9 @@ jobs:
           code=$(curl -s -o /tmp/b -w '%{http_code}' -m 20 -X POST https://api.hyperliquid.xyz/info -H 'Content-Type: application/json' -d '{"type":"candleSnapshot","req":{"coin":"BTC","interval":"1d","startTime":1765900800000}}'); echo "$code hyperliquid"; head -c 200 /tmp/b; echo
       - name: Backtest
         if: steps.m.outputs.mode == 'backtest'
-        run: python3 d1_paper.py --backtest "${{ inputs.start }}" | tee "backtest_${{ inputs.start }}.txt"
+        env:
+          D1_CAP_COIN: ${{ inputs.cap_coin }}
+        run: python3 d1_paper.py --backtest "${{ inputs.start }}" | tee "backtest_${{ inputs.start }}_cap${{ inputs.cap_coin }}.txt"
       - name: Paper run
         if: steps.m.outputs.mode == 'daily' || steps.m.outputs.mode == 'hourly'
         run: python3 d1_paper.py --${{ steps.m.outputs.mode }} | tee last_report.txt
@@ -63,7 +68,7 @@ jobs:
         run: |
           git config user.name "d1-paper-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f state.json daily_log.csv hourly_log.csv dashboard.json last_report.txt backtest_*.txt 2>/dev/null || true
+          for f in state.json daily_log.csv hourly_log.csv dashboard.json last_report.txt backtest_*.txt; do [ -e "$f" ] && git add -f "$f"; done
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "paper: ${{ steps.m.outputs.mode }} $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase --quiet && git push && break; sleep 5; done

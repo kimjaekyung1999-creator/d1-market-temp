@@ -1,8 +1,8 @@
 {
  "version": 2,
  "start_equity": 10000.0,
- "cash": 28894.722477763476,
- "equity": 10000.0,
+ "cash": 28899.13179125974,
+ "equity": 9381.32,
  "peak": 10000.0,
  "dd_alerted": [],
  "day_drop_alerted": "2026-12-16",
@@ -21,7 +21,7 @@
    "notional": 3646.9,
    "lev": 0.365,
    "entry_cost": 4.011587378765166,
-   "funding": 0.0
+   "funding": -0.6394515856186523
   },
   "ETH": {
    "side": "short",
@@ -34,7 +34,7 @@
    "notional": 3577.18,
    "lev": 0.358,
    "entry_cost": 3.9348939996246286,
-   "funding": 0.0
+   "funding": -0.679867129854811
   },
   "BNB": {
    "side": "short",
@@ -47,7 +47,7 @@
    "notional": 4289.29,
    "lev": 0.429,
    "entry_cost": 4.718218807957084,
-   "funding": 0.0
+   "funding": -1.302669675242929
   },
   "XRP": {
    "side": "short",
@@ -60,7 +60,7 @@
    "notional": 3961.91,
    "lev": 0.396,
    "entry_cost": 4.358106389282227,
-   "funding": 0.0
+   "funding": -0.9431986638363726
   },
   "SOL": {
    "side": "short",
@@ -73,14 +73,14 @@
    "notional": 3440.25,
    "lev": 0.344,
    "entry_cost": 3.784275940678658,
-   "funding": 0.0
+   "funding": -0.8441264417080159
   }
  },
  "pending": null,
- "last_closed": "2026-12-16",
+ "last_closed": "2026-12-17",
  "last_open_filled": "2026-12-17",
- "last_hour": "2026-12-17T22:00:00+00:00",
- "last_hour_run": "2026-12-17T23:00:00+00:00",
+ "last_hour": "2026-12-17T23:00:00+00:00",
+ "last_hour_run": "2026-12-18T00:00:00+00:00",
  "regime": -1,
  "breadth": 0.0,
  "trades": [

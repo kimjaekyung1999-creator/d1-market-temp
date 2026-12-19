@@ -2,13 +2,13 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-19 03:41",
+ "updated_utc": "2026-12-19 04:41",
  "start_equity": 10000.0,
- "equity": 8505.72,
- "total_return_pct": -14.94,
- "day_pnl_pct": -4.27,
+ "equity": 8429.96,
+ "total_return_pct": -15.7,
+ "day_pnl_pct": -5.13,
  "peak": 10000.0,
- "drawdown_pct": -14.94,
+ "drawdown_pct": -15.7,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
@@ -19,52 +19,52 @@
    "side": "short",
    "entry": 44009.7931,
    "entry_date": "2026-12-17",
-   "price": 46870.8,
+   "price": 46988.3,
    "stop": 48838.335562,
-   "stop_distance_pct": 4.2,
+   "stop_distance_pct": 3.94,
    "notional": 3646.9,
    "leverage": 0.365,
-   "upnl": -237.08,
-   "upnl_pct": -6.5
+   "upnl": -246.82,
+   "upnl_pct": -6.77
   },
   {
    "sym": "BNB",
    "side": "short",
    "entry": 430.130922,
    "entry_date": "2026-12-17",
-   "price": 450.66,
+   "price": 452.75,
    "stop": 470.254114,
-   "stop_distance_pct": 4.35,
+   "stop_distance_pct": 3.87,
    "notional": 4289.29,
    "leverage": 0.429,
-   "upnl": -204.72,
-   "upnl_pct": -4.77
+   "upnl": -225.56,
+   "upnl_pct": -5.26
   },
   {
    "sym": "XRP",
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7886,
+   "price": 0.7932,
    "stop": 0.806995,
-   "stop_distance_pct": 2.33,
+   "stop_distance_pct": 1.74,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -300.64,
-   "upnl_pct": -7.59
+   "upnl": -325.5,
+   "upnl_pct": -8.22
   },
   {
    "sym": "SOL",
    "side": "short",
    "entry": 54.163746,
    "entry_date": "2026-12-17",
-   "price": 59.41,
+   "price": 59.73,
    "stop": 60.463287,
-   "stop_distance_pct": 1.77,
+   "stop_distance_pct": 1.23,
    "notional": 3440.25,
    "leverage": 0.344,
-   "upnl": -333.22,
-   "upnl_pct": -9.69
+   "upnl": -353.54,
+   "upnl_pct": -10.28
   }
  ],
  "pending": null,
@@ -237,6 +237,10 @@
   {
    "time": "2026-12-19 03:41",
    "equity": 8505.72
+  },
+  {
+   "time": "2026-12-19 04:41",
+   "equity": 8429.96
   }
  ],
  "daily_log": [

@@ -2,13 +2,13 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-19 07:48",
+ "updated_utc": "2026-12-19 08:41",
  "start_equity": 10000.0,
- "equity": 8333.72,
- "total_return_pct": -16.66,
- "day_pnl_pct": -6.21,
+ "equity": 8297.75,
+ "total_return_pct": -17.02,
+ "day_pnl_pct": -6.61,
  "peak": 10000.0,
- "drawdown_pct": -16.66,
+ "drawdown_pct": -17.02,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
@@ -19,57 +19,45 @@
    "side": "short",
    "entry": 44009.7931,
    "entry_date": "2026-12-17",
-   "price": 47139.1,
+   "price": 47150.1,
    "stop": 48838.335562,
-   "stop_distance_pct": 3.6,
+   "stop_distance_pct": 3.58,
    "notional": 3646.9,
    "leverage": 0.365,
-   "upnl": -259.31,
-   "upnl_pct": -7.11
+   "upnl": -260.22,
+   "upnl_pct": -7.14
   },
   {
    "sym": "BNB",
    "side": "short",
    "entry": 430.130922,
    "entry_date": "2026-12-17",
-   "price": 455.91,
+   "price": 456.31,
    "stop": 470.254114,
-   "stop_distance_pct": 3.15,
+   "stop_distance_pct": 3.06,
    "notional": 4289.29,
    "leverage": 0.429,
-   "upnl": -257.07,
-   "upnl_pct": -5.99
+   "upnl": -261.06,
+   "upnl_pct": -6.09
   },
   {
    "sym": "XRP",
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7964,
+   "price": 0.799,
    "stop": 0.806995,
-   "stop_distance_pct": 1.33,
+   "stop_distance_pct": 1.0,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -342.8,
-   "upnl_pct": -8.65
-  },
-  {
-   "sym": "SOL",
-   "side": "short",
-   "entry": 54.163746,
-   "entry_date": "2026-12-17",
-   "price": 60.28,
-   "stop": 60.463287,
-   "stop_distance_pct": 0.3,
-   "notional": 3440.25,
-   "leverage": 0.344,
-   "upnl": -388.48,
-   "upnl_pct": -11.29
+   "upnl": -356.85,
+   "upnl_pct": -9.01
   }
  ],
  "pending": null,
  "blocked": [
-  "ETH"
+  "ETH",
+  "SOL"
  ],
  "equity_daily": [
   {
@@ -253,6 +241,10 @@
   {
    "time": "2026-12-19 07:48",
    "equity": 8333.72
+  },
+  {
+   "time": "2026-12-19 08:41",
+   "equity": 8297.75
   }
  ],
  "daily_log": [
@@ -366,6 +358,17 @@
    "exit": 1511.930619,
    "qty": -2.631394981906996,
    "pnl": -408.94
+  },
+  {
+   "time": "2026-12-19 07:00",
+   "sym": "SOL",
+   "side": "short",
+   "action": "exit",
+   "reason": "stop",
+   "entry": 54.163746,
+   "exit": 60.481426,
+   "qty": -63.51574824906712,
+   "pnl": -407.64
   }
  ],
  "alerts": [
@@ -400,6 +403,10 @@
   {
    "time": "2026-12-18 17:38",
    "text": "ETH short closed (stop) at 1511.93, PnL -408.94 USDT"
+  },
+  {
+   "time": "2026-12-19 08:41",
+   "text": "SOL short closed (stop) at 60.4814, PnL -407.64 USDT"
   }
  ],
  "settings": {

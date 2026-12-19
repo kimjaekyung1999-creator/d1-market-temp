@@ -1,7 +1,7 @@
 {
  "version": 2,
  "start_equity": 10000.0,
- "cash": 24919.731344732645,
+ "cash": 21073.98266698939,
  "equity": 8885.48,
  "peak": 10000.0,
  "dd_alerted": [],
@@ -9,7 +9,8 @@
  "book_dir": -1,
  "signal_dir": -1,
  "stopped": [
-  "ETH"
+  "ETH",
+  "SOL"
  ],
  "positions": {
   "BTC": {
@@ -50,26 +51,13 @@
    "lev": 0.396,
    "entry_cost": 4.358106389282227,
    "funding": -2.0394877139864067
-  },
-  "SOL": {
-   "side": "short",
-   "qty": -63.51574824906712,
-   "entry": 54.163746,
-   "entry_date": "2026-12-17",
-   "stop_dist": 6.2995406185217995,
-   "stop": 60.463286618521806,
-   "best": 53.99,
-   "notional": 3440.25,
-   "lev": 0.344,
-   "entry_cost": 3.784275940678658,
-   "funding": -1.641031976949544
   }
  },
  "pending": null,
  "last_closed": "2026-12-18",
  "last_open_filled": "2026-12-17",
- "last_hour": "2026-12-19T06:00:00+00:00",
- "last_hour_run": "2026-12-19T07:00:00+00:00",
+ "last_hour": "2026-12-19T07:00:00+00:00",
+ "last_hour_run": "2026-12-19T08:00:00+00:00",
  "regime": -1,
  "breadth": 0.0,
  "trades": [
@@ -138,6 +126,17 @@
    "exit": 1511.930619,
    "qty": -2.631394981906996,
    "pnl": -408.94
+  },
+  {
+   "time": "2026-12-19 07:00",
+   "sym": "SOL",
+   "side": "short",
+   "action": "exit",
+   "reason": "stop",
+   "entry": 54.163746,
+   "exit": 60.481426,
+   "qty": -63.51574824906712,
+   "pnl": -407.64
   }
  ],
  "alerts": [
@@ -172,6 +171,10 @@
   {
    "time": "2026-12-18 17:38",
    "text": "ETH short closed (stop) at 1511.93, PnL -408.94 USDT"
+  },
+  {
+   "time": "2026-12-19 08:41",
+   "text": "SOL short closed (stop) at 60.4814, PnL -407.64 USDT"
   }
  ]
 }

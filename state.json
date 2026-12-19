@@ -68,8 +68,8 @@
  "pending": null,
  "last_closed": "2026-12-18",
  "last_open_filled": "2026-12-17",
- "last_hour": "2026-12-18T23:00:00+00:00",
- "last_hour_run": "2026-12-19T00:00:00+00:00",
+ "last_hour": "2026-12-19T00:00:00+00:00",
+ "last_hour_run": "2026-12-19T01:00:00+00:00",
  "regime": -1,
  "breadth": 0.0,
  "trades": [

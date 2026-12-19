@@ -2,69 +2,69 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-18 23:31",
+ "updated_utc": "2026-12-19 00:53",
  "start_equity": 10000.0,
- "equity": 8891.66,
- "total_return_pct": -11.08,
- "day_pnl_pct": -5.22,
+ "equity": 8656.06,
+ "total_return_pct": -13.44,
+ "day_pnl_pct": -2.58,
  "peak": 10000.0,
- "drawdown_pct": -11.08,
+ "drawdown_pct": -13.44,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
- "last_daily_close": "2026-12-17",
+ "last_daily_close": "2026-12-18",
  "positions": [
   {
    "sym": "BTC",
    "side": "short",
    "entry": 44009.7931,
    "entry_date": "2026-12-17",
-   "price": 45667.8,
+   "price": 46166.5,
    "stop": 48838.335562,
-   "stop_distance_pct": 6.94,
+   "stop_distance_pct": 5.79,
    "notional": 3646.9,
    "leverage": 0.365,
-   "upnl": -137.39,
-   "upnl_pct": -3.77
+   "upnl": -178.72,
+   "upnl_pct": -4.9
   },
   {
    "sym": "BNB",
    "side": "short",
    "entry": 430.130922,
    "entry_date": "2026-12-17",
-   "price": 442.6,
+   "price": 447.79,
    "stop": 470.254114,
-   "stop_distance_pct": 6.25,
+   "stop_distance_pct": 5.02,
    "notional": 4289.29,
    "leverage": 0.429,
-   "upnl": -124.34,
-   "upnl_pct": -2.9
+   "upnl": -176.1,
+   "upnl_pct": -4.11
   },
   {
    "sym": "XRP",
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7702,
+   "price": 0.7797,
    "stop": 0.806995,
-   "stop_distance_pct": 4.78,
+   "stop_distance_pct": 3.5,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -201.18,
-   "upnl_pct": -5.08
+   "upnl": -252.53,
+   "upnl_pct": -6.37
   },
   {
    "sym": "SOL",
    "side": "short",
    "entry": 54.163746,
    "entry_date": "2026-12-17",
-   "price": 57.68,
+   "price": 59.17,
    "stop": 60.463287,
-   "stop_distance_pct": 4.83,
+   "stop_distance_pct": 2.19,
    "notional": 3440.25,
    "leverage": 0.344,
-   "upnl": -223.34,
-   "upnl_pct": -6.49
+   "upnl": -317.98,
+   "upnl_pct": -9.24
   }
  ],
  "pending": null,
@@ -79,6 +79,10 @@
   {
    "date": "2026-12-17",
    "equity": 9381.32
+  },
+  {
+   "date": "2026-12-18",
+   "equity": 8885.48
   }
  ],
  "equity_hourly": [
@@ -217,6 +221,10 @@
   {
    "time": "2026-12-18 23:31",
    "equity": 8891.66
+  },
+  {
+   "time": "2026-12-19 00:53",
+   "equity": 8656.06
   }
  ],
  "daily_log": [
@@ -246,6 +254,20 @@
    "drawdown_pct": -6.19,
    "open_positions": 5,
    "gross_lev": 2.08,
+   "next_open_action": NaN
+  },
+  {
+   "date": "2026-12-18",
+   "regime": "down",
+   "breadth": 0.0,
+   "btc_close": 45717.8,
+   "btc_ema20": 49542.23,
+   "btc_ema50": 58335.79,
+   "equity": 8885.48,
+   "day_pnl_pct": -5.285,
+   "drawdown_pct": -11.15,
+   "open_positions": 4,
+   "gross_lev": 1.805,
    "next_open_action": NaN
   }
  ],

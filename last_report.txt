@@ -1,5 +1,4 @@
-ALERT: SOL short closed (stop) at 60.4814, PnL -407.64 USDT
-[hourly 2026-12-19 08:41 UTC] equity 8,297.75 USDT  day -6.61%  total -17.02%  DD -17.0%  regime down
-  BTC  short entry 44009.8    now 47150.1    uPnL   -260.22 (-7.1%)  stop 48838.3    (3.6% away)  3,647 USDT 0.36x
-  BNB  short entry 430.131    now 456.31     uPnL   -261.06 (-6.1%)  stop 470.254    (3.1% away)  4,289 USDT 0.43x
-  XRP  short entry 0.73298    now 0.799      uPnL   -356.85 (-9.0%)  stop 0.806995   (1.0% away)  3,962 USDT 0.40x
+[hourly 2026-12-19 09:39 UTC] equity 8,328.01 USDT  day -6.27%  total -16.72%  DD -16.7%  regime down
+  BTC  short entry 44009.8    now 47050.7    uPnL   -251.99 (-6.9%)  stop 48838.3    (3.8% away)  3,647 USDT 0.36x
+  BNB  short entry 430.131    now 455.89     uPnL   -256.87 (-6.0%)  stop 470.254    (3.2% away)  4,289 USDT 0.43x
+  XRP  short entry 0.73298    now 0.7957     uPnL   -339.02 (-8.6%)  stop 0.806995   (1.4% away)  3,962 USDT 0.40x

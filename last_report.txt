@@ -1,7 +1,4 @@
-[daily 2026-12-20 00:50 UTC] judged close of 2026-12-19
-regime down  breadth 0.0% (12 coins above EMA50)  BTC 47,059.1 vs EMA20 49,305.7 / EMA50 57,893.6
-equity 8,386.39 USDT  total -16.14%  peak 10,000  DD -16.1%
-  BTC  short entry 44009.8    now 46973.8    uPnL   -245.61 (-6.7%)  stop 48838.3    (4.0% away)  3,647 USDT 0.36x
-  BNB  short entry 430.131    now 453.38     uPnL   -231.84 (-5.4%)  stop 470.254    (3.7% away)  4,289 USDT 0.43x
-  XRP  short entry 0.73298    now 0.7913     uPnL   -315.23 (-8.0%)  stop 0.806995   (2.0% away)  3,962 USDT 0.40x
-blocked until the regime direction changes: ETH, SOL
+[hourly 2026-12-20 01:47 UTC] equity 8,422.64 USDT  day +0.73%  total -15.77%  DD -15.8%  regime down
+  BTC  short entry 44009.8    now 46919      uPnL   -241.07 (-6.6%)  stop 48838.3    (4.1% away)  3,647 USDT 0.36x
+  BNB  short entry 430.131    now 452.26     uPnL   -220.67 (-5.1%)  stop 470.254    (4.0% away)  4,289 USDT 0.43x
+  XRP  short entry 0.73298    now 0.7875     uPnL   -294.69 (-7.4%)  stop 0.806995   (2.5% away)  3,962 USDT 0.40x

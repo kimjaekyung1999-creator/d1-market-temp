@@ -1,4 +1,4 @@
-[hourly 2026-12-22 15:50 UTC] equity 8,842.39 USDT  day -0.36%  total -11.58%  DD -11.6%  regime down
-  BTC  short entry 44009.8    now 45590.7    uPnL   -131.00 (-3.6%)  stop 48838.3    (7.1% away)  3,647 USDT 0.36x
-  BNB  short entry 430.131    now 444.27     uPnL   -141.00 (-3.3%)  stop 470.254    (5.8% away)  4,289 USDT 0.43x
-  XRP  short entry 0.73298    now 0.7455     uPnL    -67.67 (-1.7%)  stop 0.806995   (8.2% away)  3,962 USDT 0.40x
+[hourly 2026-12-22 16:52 UTC] equity 8,909.65 USDT  day +0.40%  total -10.90%  DD -10.9%  regime down
+  BTC  short entry 44009.8    now 45381.4    uPnL   -113.66 (-3.1%)  stop 48838.3    (7.6% away)  3,647 USDT 0.36x
+  BNB  short entry 430.131    now 441.92     uPnL   -117.56 (-2.7%)  stop 470.254    (6.4% away)  4,289 USDT 0.43x
+  XRP  short entry 0.73298    now 0.7406     uPnL    -41.19 (-1.0%)  stop 0.806995   (9.0% away)  3,962 USDT 0.40x

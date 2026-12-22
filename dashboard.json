@@ -2,56 +2,56 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-21 23:38",
+ "updated_utc": "2026-12-22 00:57",
  "start_equity": 10000.0,
- "equity": 8891.59,
- "total_return_pct": -11.08,
- "day_pnl_pct": 4.24,
+ "equity": 8885.48,
+ "total_return_pct": -11.15,
+ "day_pnl_pct": 0.13,
  "peak": 10000.0,
- "drawdown_pct": -11.08,
+ "drawdown_pct": -11.15,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
- "last_daily_close": "2026-12-20",
+ "last_daily_close": "2026-12-21",
  "positions": [
   {
    "sym": "BTC",
    "side": "short",
    "entry": 44009.7931,
    "entry_date": "2026-12-17",
-   "price": 44947.9,
+   "price": 45030.7,
    "stop": 48838.335562,
-   "stop_distance_pct": 8.66,
+   "stop_distance_pct": 8.46,
    "notional": 3646.9,
    "leverage": 0.365,
-   "upnl": -77.74,
-   "upnl_pct": -2.13
+   "upnl": -84.6,
+   "upnl_pct": -2.32
   },
   {
    "sym": "BNB",
    "side": "short",
    "entry": 430.130922,
    "entry_date": "2026-12-17",
-   "price": 440.5,
+   "price": 440.7,
    "stop": 470.254114,
-   "stop_distance_pct": 6.75,
+   "stop_distance_pct": 6.71,
    "notional": 4289.29,
    "leverage": 0.429,
-   "upnl": -103.4,
-   "upnl_pct": -2.41
+   "upnl": -105.4,
+   "upnl_pct": -2.46
   },
   {
    "sym": "XRP",
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7531,
+   "price": 0.7527,
    "stop": 0.806995,
-   "stop_distance_pct": 7.16,
+   "stop_distance_pct": 7.21,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -108.75,
-   "upnl_pct": -2.74
+   "upnl": -106.59,
+   "upnl_pct": -2.69
   }
  ],
  "pending": null,
@@ -79,6 +79,10 @@
   {
    "date": "2026-12-20",
    "equity": 8530.16
+  },
+  {
+   "date": "2026-12-21",
+   "equity": 8874.22
   }
  ],
  "equity_hourly": [
@@ -489,6 +493,10 @@
   {
    "time": "2026-12-21 23:38",
    "equity": 8891.59
+  },
+  {
+   "time": "2026-12-22 00:57",
+   "equity": 8885.48
   }
  ],
  "daily_log": [
@@ -560,6 +568,20 @@
    "drawdown_pct": -14.7,
    "open_positions": 3,
    "gross_lev": 1.471,
+   "next_open_action": NaN
+  },
+  {
+   "date": "2026-12-21",
+   "regime": "down",
+   "breadth": 0.0,
+   "btc_close": 45028.1,
+   "btc_ema20": 48649.78,
+   "btc_ema50": 56956.78,
+   "equity": 8874.22,
+   "day_pnl_pct": 4.033,
+   "drawdown_pct": -11.26,
+   "open_positions": 3,
+   "gross_lev": 1.375,
    "next_open_action": NaN
   }
  ],

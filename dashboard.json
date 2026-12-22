@@ -2,13 +2,13 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-22 08:11",
+ "updated_utc": "2026-12-22 09:51",
  "start_equity": 10000.0,
- "equity": 8976.75,
- "total_return_pct": -10.23,
- "day_pnl_pct": 1.16,
+ "equity": 8860.51,
+ "total_return_pct": -11.39,
+ "day_pnl_pct": -0.15,
  "peak": 10000.0,
- "drawdown_pct": -10.23,
+ "drawdown_pct": -11.39,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
@@ -19,39 +19,39 @@
    "side": "short",
    "entry": 44009.7931,
    "entry_date": "2026-12-17",
-   "price": 44854.4,
+   "price": 45384.9,
    "stop": 48838.335562,
-   "stop_distance_pct": 8.88,
+   "stop_distance_pct": 7.61,
    "notional": 3646.9,
    "leverage": 0.365,
-   "upnl": -69.99,
-   "upnl_pct": -1.92
+   "upnl": -113.95,
+   "upnl_pct": -3.12
   },
   {
    "sym": "BNB",
    "side": "short",
    "entry": 430.130922,
    "entry_date": "2026-12-17",
-   "price": 438.92,
+   "price": 442.97,
    "stop": 470.254114,
-   "stop_distance_pct": 7.14,
+   "stop_distance_pct": 6.16,
    "notional": 4289.29,
    "leverage": 0.429,
-   "upnl": -87.65,
-   "upnl_pct": -2.04
+   "upnl": -128.03,
+   "upnl_pct": -2.98
   },
   {
    "sym": "XRP",
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7418,
+   "price": 0.7477,
    "stop": 0.806995,
-   "stop_distance_pct": 8.79,
+   "stop_distance_pct": 7.93,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -47.67,
-   "upnl_pct": -1.2
+   "upnl": -79.56,
+   "upnl_pct": -2.01
   }
  ],
  "pending": null,
@@ -521,6 +521,10 @@
   {
    "time": "2026-12-22 08:11",
    "equity": 8976.75
+  },
+  {
+   "time": "2026-12-22 09:51",
+   "equity": 8860.51
   }
  ],
  "daily_log": [

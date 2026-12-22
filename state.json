@@ -1,7 +1,7 @@
 {
  "version": 2,
  "start_equity": 10000.0,
- "cash": 21080.161998450796,
+ "cash": 12331.509914929567,
  "equity": 8874.22,
  "peak": 10000.0,
  "dd_alerted": [],
@@ -10,35 +10,11 @@
  "signal_dir": -1,
  "stopped": [
   "ETH",
-  "SOL"
+  "SOL",
+  "BTC",
+  "BNB"
  ],
  "positions": {
-  "BTC": {
-   "side": "short",
-   "qty": -0.08286559331857532,
-   "entry": 44009.7931,
-   "entry_date": "2026-12-17",
-   "stop_dist": 4828.542462401117,
-   "stop": 48838.33556240112,
-   "best": 43806.0,
-   "notional": 3646.9,
-   "lev": 0.365,
-   "entry_cost": 4.011587378765166,
-   "funding": -2.0485885085859565
-  },
-  "BNB": {
-   "side": "short",
-   "qty": -9.97205642754401,
-   "entry": 430.130922,
-   "entry_date": "2026-12-17",
-   "stop_dist": 40.12319218446088,
-   "stop": 470.2541141844609,
-   "best": 428.02,
-   "notional": 4289.29,
-   "lev": 0.429,
-   "entry_cost": 4.718218807957084,
-   "funding": -5.330571317327667
-  },
   "XRP": {
    "side": "short",
    "qty": -5405.215262543137,
@@ -56,8 +32,8 @@
  "pending": null,
  "last_closed": "2026-12-21",
  "last_open_filled": "2026-12-17",
- "last_hour": "2026-12-22T21:00:00+00:00",
- "last_hour_run": "2026-12-22T22:00:00+00:00",
+ "last_hour": "2026-12-22T22:00:00+00:00",
+ "last_hour_run": "2026-12-22T23:00:00+00:00",
  "regime": -1,
  "breadth": 0.0,
  "trades": [
@@ -137,6 +113,28 @@
    "exit": 60.481426,
    "qty": -63.51574824906712,
    "pnl": -407.64
+  },
+  {
+   "time": "2026-12-22 22:00",
+   "sym": "BTC",
+   "side": "short",
+   "action": "exit",
+   "reason": "stop",
+   "entry": 44009.7931,
+   "exit": 48852.987063,
+   "qty": -0.08286559331857532,
+   "pnl": -407.75
+  },
+  {
+   "time": "2026-12-22 22:00",
+   "sym": "BNB",
+   "side": "short",
+   "action": "exit",
+   "reason": "stop",
+   "entry": 430.130922,
+   "exit": 470.39519,
+   "qty": -9.97205642754401,
+   "pnl": -406.07
   }
  ],
  "alerts": [
@@ -175,6 +173,14 @@
   {
    "time": "2026-12-19 08:41",
    "text": "SOL short closed (stop) at 60.4814, PnL -407.64 USDT"
+  },
+  {
+   "time": "2026-12-22 23:39",
+   "text": "BTC short closed (stop) at 48853, PnL -407.75 USDT"
+  },
+  {
+   "time": "2026-12-22 23:39",
+   "text": "BNB short closed (stop) at 470.395, PnL -406.07 USDT"
   }
  ]
 }

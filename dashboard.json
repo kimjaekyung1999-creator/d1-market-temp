@@ -2,62 +2,38 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-22 22:41",
+ "updated_utc": "2026-12-22 23:39",
  "start_equity": 10000.0,
- "equity": 8196.47,
- "total_return_pct": -18.04,
- "day_pnl_pct": -7.64,
+ "equity": 8116.52,
+ "total_return_pct": -18.83,
+ "day_pnl_pct": -8.54,
  "peak": 10000.0,
- "drawdown_pct": -18.04,
+ "drawdown_pct": -18.83,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
  "last_daily_close": "2026-12-21",
  "positions": [
   {
-   "sym": "BTC",
-   "side": "short",
-   "entry": 44009.7931,
-   "entry_date": "2026-12-17",
-   "price": 48397.2,
-   "stop": 48838.335562,
-   "stop_distance_pct": 0.91,
-   "notional": 3646.9,
-   "leverage": 0.365,
-   "upnl": -363.57,
-   "upnl_pct": -9.97
-  },
-  {
-   "sym": "BNB",
-   "side": "short",
-   "entry": 430.130922,
-   "entry_date": "2026-12-17",
-   "price": 464.69,
-   "stop": 470.254114,
-   "stop_distance_pct": 1.2,
-   "notional": 4289.29,
-   "leverage": 0.429,
-   "upnl": -344.63,
-   "upnl_pct": -8.03
-  },
-  {
    "sym": "XRP",
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7843,
+   "price": 0.7798,
    "stop": 0.806995,
-   "stop_distance_pct": 2.89,
+   "stop_distance_pct": 3.49,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -277.4,
-   "upnl_pct": -7.0
+   "upnl": -253.07,
+   "upnl_pct": -6.39
   }
  ],
  "pending": null,
  "blocked": [
   "ETH",
-  "SOL"
+  "SOL",
+  "BTC",
+  "BNB"
  ],
  "equity_daily": [
   {
@@ -573,6 +549,10 @@
   {
    "time": "2026-12-22 22:41",
    "equity": 8196.47
+  },
+  {
+   "time": "2026-12-22 23:39",
+   "equity": 8116.52
   }
  ],
  "daily_log": [
@@ -739,6 +719,28 @@
    "exit": 60.481426,
    "qty": -63.51574824906712,
    "pnl": -407.64
+  },
+  {
+   "time": "2026-12-22 22:00",
+   "sym": "BTC",
+   "side": "short",
+   "action": "exit",
+   "reason": "stop",
+   "entry": 44009.7931,
+   "exit": 48852.987063,
+   "qty": -0.08286559331857532,
+   "pnl": -407.75
+  },
+  {
+   "time": "2026-12-22 22:00",
+   "sym": "BNB",
+   "side": "short",
+   "action": "exit",
+   "reason": "stop",
+   "entry": 430.130922,
+   "exit": 470.39519,
+   "qty": -9.97205642754401,
+   "pnl": -406.07
   }
  ],
  "alerts": [
@@ -777,6 +779,14 @@
   {
    "time": "2026-12-19 08:41",
    "text": "SOL short closed (stop) at 60.4814, PnL -407.64 USDT"
+  },
+  {
+   "time": "2026-12-22 23:39",
+   "text": "BTC short closed (stop) at 48853, PnL -407.75 USDT"
+  },
+  {
+   "time": "2026-12-22 23:39",
+   "text": "BNB short closed (stop) at 470.395, PnL -406.07 USDT"
   }
  ],
  "settings": {

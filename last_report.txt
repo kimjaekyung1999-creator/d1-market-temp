@@ -1,4 +1,5 @@
-ALERT: BTC short closed (stop) at 48853, PnL -407.75 USDT
-ALERT: BNB short closed (stop) at 470.395, PnL -406.07 USDT
-[hourly 2026-12-22 23:39 UTC] equity 8,116.52 USDT  day -8.54%  total -18.83%  DD -18.8%  regime down
-  XRP  short entry 0.73298    now 0.7798     uPnL   -253.07 (-6.4%)  stop 0.806995   (3.5% away)  3,962 USDT 0.40x
+[daily 2026-12-23 00:58 UTC] judged close of 2026-12-22
+regime down  breadth 0.0% (12 coins above EMA50)  BTC 48,024.7 vs EMA20 48,590.2 / EMA50 56,606.5
+equity 8,166.23 USDT  total -18.34%  peak 10,000  DD -18.3%
+  XRP  short entry 0.73298    now 0.7707     uPnL   -203.88 (-5.1%)  stop 0.806995   (4.7% away)  3,962 USDT 0.40x
+blocked until the regime direction changes: ETH, SOL, BTC, BNB

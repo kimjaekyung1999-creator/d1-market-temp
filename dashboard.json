@@ -2,13 +2,13 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-23 07:01",
+ "updated_utc": "2026-12-23 08:11",
  "start_equity": 10000.0,
- "equity": 8185.68,
- "total_return_pct": -18.14,
- "day_pnl_pct": 0.8,
+ "equity": 8153.25,
+ "total_return_pct": -18.47,
+ "day_pnl_pct": 0.4,
  "peak": 10000.0,
- "drawdown_pct": -18.14,
+ "drawdown_pct": -18.47,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
@@ -19,13 +19,13 @@
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7671,
+   "price": 0.7731,
    "stop": 0.806995,
-   "stop_distance_pct": 5.2,
+   "stop_distance_pct": 4.38,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -184.43,
-   "upnl_pct": -4.65
+   "upnl": -216.86,
+   "upnl_pct": -5.47
   }
  ],
  "pending": null,
@@ -581,6 +581,10 @@
   {
    "time": "2026-12-23 07:01",
    "equity": 8185.68
+  },
+  {
+   "time": "2026-12-23 08:11",
+   "equity": 8153.25
   }
  ],
  "daily_log": [

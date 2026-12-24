@@ -1,2 +1,2 @@
-[hourly 2026-12-24 10:54 UTC] equity 8,081.00 USDT  day -0.78%  total -19.19%  DD -19.2%  regime down
-  XRP  short entry 0.73298    now 0.7867     uPnL   -290.37 (-7.3%)  stop 0.806995   (2.6% away)  3,962 USDT 0.40x
+[hourly 2026-12-24 11:48 UTC] equity 8,084.78 USDT  day -0.74%  total -19.15%  DD -19.2%  regime down
+  XRP  short entry 0.73298    now 0.786      uPnL   -286.58 (-7.2%)  stop 0.806995   (2.7% away)  3,962 USDT 0.40x

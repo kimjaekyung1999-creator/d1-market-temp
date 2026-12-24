@@ -2,13 +2,13 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-24 14:00",
+ "updated_utc": "2026-12-24 14:52",
  "start_equity": 10000.0,
- "equity": 8044.24,
- "total_return_pct": -19.56,
- "day_pnl_pct": -1.23,
+ "equity": 7941.0,
+ "total_return_pct": -20.59,
+ "day_pnl_pct": -2.5,
  "peak": 10000.0,
- "drawdown_pct": -19.56,
+ "drawdown_pct": -20.59,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
@@ -19,13 +19,13 @@
    "side": "short",
    "entry": 0.73298,
    "entry_date": "2026-12-17",
-   "price": 0.7935,
+   "price": 0.8126,
    "stop": 0.806995,
-   "stop_distance_pct": 1.7,
+   "stop_distance_pct": -0.69,
    "notional": 3961.91,
    "leverage": 0.396,
-   "upnl": -327.12,
-   "upnl_pct": -8.26
+   "upnl": -430.36,
+   "upnl_pct": -10.86
   }
  ],
  "pending": null,
@@ -955,6 +955,10 @@
   {
    "time": "2026-12-22 23:39",
    "text": "BNB short closed (stop) at 470.395, PnL -406.07 USDT"
+  },
+  {
+   "time": "2026-12-24 14:52",
+   "text": "drawdown -20.6% from peak 10,000 (past -20%)"
   }
  ],
  "settings": {

@@ -1,2 +1,2 @@
-[hourly 2026-12-24 21:39 UTC] equity 7,965.19 USDT  day -2.20%  total -20.35%  DD -20.3%  regime down
+[hourly 2026-12-24 22:45 UTC] equity 7,965.19 USDT  day -2.20%  total -20.35%  DD -20.3%  regime down
   no open positions

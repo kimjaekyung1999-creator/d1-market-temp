@@ -2,38 +2,25 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-24 14:52",
+ "updated_utc": "2026-12-24 15:50",
  "start_equity": 10000.0,
- "equity": 7941.0,
- "total_return_pct": -20.59,
- "day_pnl_pct": -2.5,
+ "equity": 7965.19,
+ "total_return_pct": -20.35,
+ "day_pnl_pct": -2.2,
  "peak": 10000.0,
- "drawdown_pct": -20.59,
+ "drawdown_pct": -20.35,
  "regime": "down",
  "breadth_pct": 0,
  "book": "down",
  "last_daily_close": "2026-12-23",
- "positions": [
-  {
-   "sym": "XRP",
-   "side": "short",
-   "entry": 0.73298,
-   "entry_date": "2026-12-17",
-   "price": 0.8126,
-   "stop": 0.806995,
-   "stop_distance_pct": -0.69,
-   "notional": 3961.91,
-   "leverage": 0.396,
-   "upnl": -430.36,
-   "upnl_pct": -10.86
-  }
- ],
+ "positions": [],
  "pending": null,
  "blocked": [
   "ETH",
   "SOL",
   "BTC",
-  "BNB"
+  "BNB",
+  "XRP"
  ],
  "equity_daily": [
   {
@@ -693,6 +680,10 @@
   {
    "time": "2026-12-24 14:00",
    "equity": 8044.24
+  },
+  {
+   "time": "2026-12-24 15:50",
+   "equity": 7965.19
   }
  ],
  "daily_log": [
@@ -909,6 +900,17 @@
    "exit": 470.39519,
    "qty": -9.97205642754401,
    "pnl": -406.07
+  },
+  {
+   "time": "2026-12-24 14:00",
+   "sym": "XRP",
+   "side": "short",
+   "action": "exit",
+   "reason": "stop",
+   "entry": 0.73298,
+   "exit": 0.807237,
+   "qty": -5405.215262543137,
+   "pnl": -404.41
   }
  ],
  "alerts": [
@@ -959,6 +961,10 @@
   {
    "time": "2026-12-24 14:52",
    "text": "drawdown -20.6% from peak 10,000 (past -20%)"
+  },
+  {
+   "time": "2026-12-24 15:50",
+   "text": "XRP short closed (stop) at 0.807237, PnL -404.41 USDT"
   }
  ],
  "settings": {

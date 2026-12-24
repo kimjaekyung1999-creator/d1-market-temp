@@ -1,3 +1,2 @@
-ALERT: XRP short closed (stop) at 0.807237, PnL -404.41 USDT
-[hourly 2026-12-24 15:50 UTC] equity 7,965.19 USDT  day -2.20%  total -20.35%  DD -20.3%  regime down
+[hourly 2026-12-24 16:49 UTC] equity 7,965.19 USDT  day -2.20%  total -20.35%  DD -20.3%  regime down
   no open positions

@@ -2,13 +2,13 @@
  "version": 2,
  "start_equity": 10000.0,
  "cash": 7965.19326585041,
- "equity": 8144.78,
+ "equity": 7965.19,
  "peak": 10000.0,
  "dd_alerted": [
   -0.2
  ],
  "day_drop_alerted": "2026-12-16",
- "book_dir": -1,
+ "book_dir": 0,
  "signal_dir": -1,
  "stopped": [
   "ETH",
@@ -19,10 +19,10 @@
  ],
  "positions": {},
  "pending": null,
- "last_closed": "2026-12-23",
+ "last_closed": "2026-12-24",
  "last_open_filled": "2026-12-17",
- "last_hour": "2026-12-24T22:00:00+00:00",
- "last_hour_run": "2026-12-24T23:00:00+00:00",
+ "last_hour": "2026-12-24T23:00:00+00:00",
+ "last_hour_run": "2026-12-25T00:00:00+00:00",
  "regime": -1,
  "breadth": 0.0,
  "trades": [
@@ -189,6 +189,10 @@
   {
    "time": "2026-12-24 15:50",
    "text": "XRP short closed (stop) at 0.807237, PnL -404.41 USDT"
+  },
+  {
+   "time": "2026-12-25 00:57",
+   "text": "BTC closed above EMA20: exit all at next open, then flat"
   }
  ]
 }

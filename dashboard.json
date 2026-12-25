@@ -2,17 +2,17 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-24 23:40",
+ "updated_utc": "2026-12-25 00:57",
  "start_equity": 10000.0,
  "equity": 7965.19,
  "total_return_pct": -20.35,
- "day_pnl_pct": -2.2,
+ "day_pnl_pct": 0.0,
  "peak": 10000.0,
  "drawdown_pct": -20.35,
  "regime": "down",
  "breadth_pct": 0,
- "book": "down",
- "last_daily_close": "2026-12-23",
+ "book": "neutral",
+ "last_daily_close": "2026-12-24",
  "positions": [],
  "pending": null,
  "blocked": [
@@ -54,6 +54,10 @@
   {
    "date": "2026-12-23",
    "equity": 8144.78
+  },
+  {
+   "date": "2026-12-24",
+   "equity": 7965.19
   }
  ],
  "equity_hourly": [
@@ -716,6 +720,10 @@
   {
    "time": "2026-12-24 23:40",
    "equity": 7965.19
+  },
+  {
+   "time": "2026-12-25 00:57",
+   "equity": 7965.19
   }
  ],
  "daily_log": [
@@ -830,6 +838,20 @@
    "open_positions": 1,
    "gross_lev": 0.514,
    "next_open_action": NaN
+  },
+  {
+   "date": "2026-12-24",
+   "regime": "down",
+   "breadth": 0.0,
+   "btc_close": 49185.4,
+   "btc_ema20": 48513.73,
+   "btc_ema50": 55955.2,
+   "equity": 7965.19,
+   "day_pnl_pct": -2.205,
+   "drawdown_pct": -20.35,
+   "open_positions": 0,
+   "gross_lev": 0.0,
+   "next_open_action": "ema20_exit"
   }
  ],
  "monthly": [],
@@ -997,6 +1019,10 @@
   {
    "time": "2026-12-24 15:50",
    "text": "XRP short closed (stop) at 0.807237, PnL -404.41 USDT"
+  },
+  {
+   "time": "2026-12-25 00:57",
+   "text": "BTC closed above EMA20: exit all at next open, then flat"
   }
  ],
  "settings": {

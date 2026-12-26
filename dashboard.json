@@ -2,7 +2,7 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2026-12-25 23:36",
+ "updated_utc": "2026-12-26 00:55",
  "start_equity": 10000.0,
  "equity": 7965.19,
  "total_return_pct": -20.35,
@@ -12,7 +12,7 @@
  "regime": "down",
  "breadth_pct": 0,
  "book": "neutral",
- "last_daily_close": "2026-12-24",
+ "last_daily_close": "2026-12-25",
  "positions": [],
  "pending": null,
  "blocked": [
@@ -57,6 +57,10 @@
   },
   {
    "date": "2026-12-24",
+   "equity": 7965.19
+  },
+  {
+   "date": "2026-12-25",
    "equity": 7965.19
   }
  ],
@@ -808,6 +812,10 @@
   {
    "time": "2026-12-25 23:36",
    "equity": 7965.19
+  },
+  {
+   "time": "2026-12-26 00:55",
+   "equity": 7965.19
   }
  ],
  "daily_log": [
@@ -936,6 +944,20 @@
    "open_positions": 0,
    "gross_lev": 0.0,
    "next_open_action": "ema20_exit"
+  },
+  {
+   "date": "2026-12-25",
+   "regime": "down",
+   "breadth": 0.0,
+   "btc_close": 49882.9,
+   "btc_ema20": 48644.12,
+   "btc_ema50": 55717.07,
+   "equity": 7965.19,
+   "day_pnl_pct": 0.0,
+   "drawdown_pct": -20.35,
+   "open_positions": 0,
+   "gross_lev": 0.0,
+   "next_open_action": NaN
   }
  ],
  "monthly": [],

@@ -1,2 +1,6 @@
-[hourly 2026-12-29 23:38 UTC] equity 7,965.19 USDT  day +0.00%  total -20.35%  DD -20.3%  regime down
+ALERT: new down signal: short nothing at next open
+[daily 2026-12-30 00:56 UTC] judged close of 2026-12-29
+regime down  breadth 0.0% (12 coins above EMA50)  BTC 48,050.1 vs EMA20 48,713.2 / EMA50 54,706.8
+equity 7,965.19 USDT  total -20.35%  peak 10,000  DD -20.3%
   no open positions
+blocked until the regime direction changes: ETH, SOL, BTC, BNB, XRP

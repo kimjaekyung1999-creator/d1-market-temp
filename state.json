@@ -8,7 +8,7 @@
   -0.2
  ],
  "day_drop_alerted": "2026-12-16",
- "book_dir": -1,
+ "book_dir": 0,
  "signal_dir": -1,
  "stopped": [
   "ETH",
@@ -19,10 +19,10 @@
  ],
  "positions": {},
  "pending": null,
- "last_closed": "2026-12-29",
+ "last_closed": "2026-12-30",
  "last_open_filled": "2026-12-17",
- "last_hour": "2026-12-30T22:00:00+00:00",
- "last_hour_run": "2026-12-30T23:00:00+00:00",
+ "last_hour": "2026-12-30T23:00:00+00:00",
+ "last_hour_run": "2026-12-31T00:00:00+00:00",
  "regime": -1,
  "breadth": 0.0,
  "trades": [
@@ -197,6 +197,10 @@
   {
    "time": "2026-12-30 00:56",
    "text": "new down signal: short nothing at next open"
+  },
+  {
+   "time": "2026-12-31 00:53",
+   "text": "BTC closed above EMA20: exit all at next open, then flat"
   }
  ]
 }

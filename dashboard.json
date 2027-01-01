@@ -2,7 +2,7 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2027-01-01 05:00",
+ "updated_utc": "2027-01-01 05:57",
  "start_equity": 10000.0,
  "equity": 7965.19,
  "total_return_pct": -20.35,

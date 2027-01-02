@@ -1,6 +1,2 @@
-ALERT: new down signal: short nothing at next open
-[daily 2027-01-02 00:54 UTC] judged close of 2027-01-01
-regime down  breadth 0.0% (12 coins above EMA50)  BTC 47,355.0 vs EMA20 48,737.4 / EMA50 54,045.5
-equity 7,965.19 USDT  total -20.35%  peak 10,000  DD -20.3%
+[hourly 2027-01-02 01:56 UTC] equity 7,965.19 USDT  day +0.00%  total -20.35%  DD -20.3%  regime down
   no open positions
-blocked until the regime direction changes: ETH, SOL, BTC, BNB, XRP

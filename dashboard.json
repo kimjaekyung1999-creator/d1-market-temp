@@ -2,7 +2,7 @@
  "strategy": "D1-시장체온 (d1-market-temp)",
  "mode": "paper",
  "data_source": "okx",
- "updated_utc": "2027-01-01 23:36",
+ "updated_utc": "2027-01-02 00:54",
  "start_equity": 10000.0,
  "equity": 7965.19,
  "total_return_pct": -20.35,
@@ -11,8 +11,8 @@
  "drawdown_pct": -20.35,
  "regime": "down",
  "breadth_pct": 0,
- "book": "neutral",
- "last_daily_close": "2026-12-31",
+ "book": "down",
+ "last_daily_close": "2027-01-01",
  "positions": [],
  "pending": null,
  "blocked": [
@@ -86,13 +86,13 @@
   {
    "date": "2026-12-31",
    "equity": 7965.19
+  },
+  {
+   "date": "2027-01-01",
+   "equity": 7965.19
   }
  ],
  "equity_hourly": [
-  {
-   "time": "2026-12-17 17:38",
-   "equity": 8795.78
-  },
   {
    "time": "2026-12-17 18:45",
    "equity": 8864.51
@@ -1432,6 +1432,10 @@
   {
    "time": "2027-01-01 23:36",
    "equity": 7965.19
+  },
+  {
+   "time": "2027-01-02 00:54",
+   "equity": 7965.19
   }
  ],
  "daily_log": [
@@ -1658,9 +1662,28 @@
    "open_positions": 0,
    "gross_lev": 0.0,
    "next_open_action": NaN
+  },
+  {
+   "date": "2027-01-01",
+   "regime": "down",
+   "breadth": 0.0,
+   "btc_close": 47355.0,
+   "btc_ema20": 48737.43,
+   "btc_ema50": 54045.5,
+   "equity": 7965.19,
+   "day_pnl_pct": 0.0,
+   "drawdown_pct": -20.35,
+   "open_positions": 0,
+   "gross_lev": 0.0,
+   "next_open_action": "signal"
   }
  ],
- "monthly": [],
+ "monthly": [
+  {
+   "month": "2027-01",
+   "return_pct": 0.0
+  }
+ ],
  "trades": [
   {
    "time": "2026-12-17",
@@ -1837,6 +1860,10 @@
   {
    "time": "2026-12-31 00:53",
    "text": "BTC closed above EMA20: exit all at next open, then flat"
+  },
+  {
+   "time": "2027-01-02 00:54",
+   "text": "new down signal: short nothing at next open"
   }
  ],
  "settings": {
